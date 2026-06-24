@@ -19,6 +19,11 @@ const stories = {
     "🐔🥚🤔💡😆",
     "🦆💼📞😳🎺",
   ],
+  scifi: [
+    "🤖🌌🔭💫🛸",
+    "🧬⚗️🦾🌐🚀",
+    "👾🕹️💻🌠🔬",
+  ],
 };
 
 const storyEl = document.getElementById("story");

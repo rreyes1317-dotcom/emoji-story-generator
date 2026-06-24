@@ -12,3 +12,4 @@ Open `index.html` in any browser — no build step needed.
 - **Romance** — candles, letters, starry nights
 - **Horror** — ghosts, storms, dark corridors
 - **Comedy** — rubber chickens, plot twists, absurdity
+- **Sci-Fi** — robots, galaxies, experiments gone right
