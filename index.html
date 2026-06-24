@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emoji Story Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Emoji Story Generator</h1>
+    <p class="subtitle">Pick a mood and get a tiny story told in emoji.</p>
+
+    <div class="moods">
+      <button data-mood="adventure">Adventure</button>
+      <button data-mood="romance">Romance</button>
+      <button data-mood="horror">Horror</button>
+      <button data-mood="comedy">Comedy</button>
+    </div>
+
+    <div class="story" id="story" aria-live="polite"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
